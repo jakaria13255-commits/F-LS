@@ -141,9 +141,8 @@ export const SheetsSyncPanel: React.FC<SheetsSyncPanelProps> = ({
                 <h3 className="mt-0.5 font-display text-base font-semibold text-slate-900">
                   {connection.spreadsheetTitle}
                 </h3>
-                <p className="mt-1 font-mono text-xs text-slate-500">
-                  ID: {connection.spreadsheetId} · Tabs: {connection.registryTabName},{' '}
-                  {connection.summaryTabName}
+                <p className="mt-1 text-xs text-slate-500">
+                  Tabs: {connection.registryTabName}, {connection.summaryTabName}
                 </p>
               </div>
             </div>
@@ -289,8 +288,8 @@ export const SheetsSyncPanel: React.FC<SheetsSyncPanelProps> = ({
               Connect Existing Google Sheet
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              Paste any Google Sheets URL or Spreadsheet ID to inspect its tabs
-              and bind it to Dekko Readywears Ltd.
+              Paste your Google Sheets link to load its tabs and connect it to
+              Dekko Readywears Ltd.
             </p>
 
             <form onSubmit={handleInspect} className="mt-4 space-y-3">

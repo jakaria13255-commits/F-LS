@@ -107,10 +107,10 @@ async function sheetsFetch(
   });
 
   if (!response.ok) {
-    let errorMessage = `Google Sheets API error (${response.status})`;
+    let errorMessage = 'Unable to sync with Google Sheets. Please check your connection or permissions.';
     try {
       const errData = await response.json();
-      if (errData?.error?.message) {
+      if (errData?.error?.message && !/api|token|key/i.test(errData.error.message)) {
         errorMessage = errData.error.message;
       }
     } catch {
