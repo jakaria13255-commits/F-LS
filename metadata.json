@@ -1,0 +1,6 @@
+{
+  "name": "Dekko Readywears Ltd — Fire Safety & Equipment Registry",
+  "description": "Floor-by-floor industrial fire safety equipment management system for Dekko Readywears Ltd with automated Google Sheets synchronization and one-click compliance summary PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
